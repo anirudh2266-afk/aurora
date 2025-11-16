@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MindCare AI</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Aurora</h1>
+    <p>Your AI-powered emotional support companion</p>
+    <header>
+  <nav class="topnav">
+    <div class="logo">
+    <div class="nav-links">
+      <!-- Add navigation links here if you want -->
+    </div>
+    <div class="user-menu">
+      <button id="loginBtn">Sign In</button>
+      <!-- Later this can become a dropdown/profile icon after login -->
+      <!-- Example: <img src="profile-icon.png" alt="Profile" class="profile-icon"> -->
+    </div>
+  </nav>
+</header>
+
+</header>
+
+<section class="module">
+    <h2>Mood Detection</h2>
+    <textarea id="moodInput" placeholder="Describe how you feel..."></textarea>
+    <button id="analyzeBtn">Analyze Mood</button>
+    <p id="moodResult"></p>
+</section>
+
+<section class="module">
+    <h2>Mindfulness Exercises</h2>
+    <button id="breathingBtn">Start Breathing Exercise</button>
+    <button id="groundingBtn">Start Grounding Exercise</button>
+    <p id="exerciseResult"></p>
+</section>
+
+<section class="module">
+    <h2>Virtual Support Circles</h2>
+    <button id="circleBtn">Join Support Circle</button>
+    <p id="circleResult"></p>
+
+    <div aria-label="Background Sound Control" style="margin-top: 15px;">
+  <button id="soundToggle" aria-pressed="false" title="Toggle background sound">🔈 Sound: Off</button>
+  <audio id="calmSound" loop>
+    <source src="OnAPianoAcloudNatureSounds.mp3" type="audio/mpeg" />
+    Your browser does not support the audio element.
+  </audio>
+</div>
+
+</section>
+
+<!-- Breathing Exercise Popup -->
+<div class="popup" id="breathingPopup">
+    <div class="popup-content">
+        <h3>Breathing Exercise</h3>
+        <div class="breathing-circle" id="breathingCircle"></div>
+        <p id="breathingText">Breathe in...</p>
+        <button id="closeBreathing">Close</button>
+    </div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
